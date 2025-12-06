@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Botarricas el Sol</string>
+    <string name="navigation_drawer_open">Abrir menú</string>
+    <string name="navigation_drawer_close">Cerrar menú</string>
+
+    <!-- Títulos -->
+    <string name="titulo_rutas">Rutas</string>
+    <string name="titulo_mapa">Mapa</string>
+    <string name="titulo_reportes">Reportes</string>
+    <string name="titulo_productos">Productos</string>
+    <string name="titulo_ventas">Ventas</string>
+
+    <!-- Botones -->
+    <string name="btn_guardar">Guardar</string>
+    <string name="btn_cancelar">Cancelar</string>
+    <string name="btn_agregar">Agregar</string>
+    <string name="btn_eliminar">Eliminar</string>
+
+    <!-- Mensajes -->
+    <string name="msg_venta_guardada">Venta guardada exitosamente</string>
+    <string name="msg_tienda_guardada">Tienda guardada exitosamente</string>
+    <string name="msg_error">Ha ocurrido un error</string>
+    <string name="msg_sin_tiendas">No hay tiendas registradas</string>
+    <string name="msg_sin_productos">No hay productos en el carrito</string>
+
+    <!-- Días de la semana -->
+    <string-array name="dias_semana">
+        <item>Lunes</item>
+        <item>Martes</item>
+        <item>Miércoles</item>
+        <item>Jueves</item>
+        <item>Viernes</item>
+        <item>Sábado</item>
+        <item>Domingo</item>
+    </string-array>
+</resources>
